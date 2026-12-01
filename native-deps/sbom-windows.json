@@ -1,6 +1,6 @@
 {
   "sbomVersion": "1.0",
-  "generatedAt": "2026-11-21T02:15:32Z",
+  "generatedAt": "2026-12-01T15:36:10Z",
   "platform": "windows",
   "manifestId": "native-deps-windows-2026.07.20.1",
   "components": [
@@ -10,7 +10,6 @@
       "releaseRevision": 3,
       "architecture": "x64",
       "license": "ImageMagick License",
-      "r2Key": "deps/imagemagick-windows-x64-b170db3ba5b048ae3b2301afec849c78ac325b2b1c7e15ebe74c6089b71c2787.zip",
       "sourceRelease": "imagemagick-windows-7.1.2-29-xfilesuite.3",
       "subComponents": [
         {
@@ -34,7 +33,7 @@
           "license": "MIT"
         }
       ],
-      "bundleSha256": "b170db3ba5b048ae3b2301afec849c78ac325b2b1c7e15ebe74c6089b71c2787"
+      "bundleSha256": "667be8e6c466201d37a00a24c6d942b401aaa3fc6d0641cf9bd3be76ddbabee0"
     },
     {
       "name": "oxipng",
@@ -42,12 +41,11 @@
       "releaseRevision": 1,
       "architecture": "x64",
       "license": "MIT",
-      "r2Key": "deps/oxipng-windows-x64-4b714c319f15939d1e602847b7cc2897b0f3f9fe0e1393dd66370d96bd722bf0.zip",
       "sourceRelease": "https://github.com/oxipng/oxipng/releases/tag/v10.2.0",
       "subComponents": [
 
       ],
-      "bundleSha256": "4b714c319f15939d1e602847b7cc2897b0f3f9fe0e1393dd66370d96bd722bf0"
+      "bundleSha256": "a81735014238265faf0e5bcc6d5519dddd5a965dcd1f33f784ae79c9fe0380a8"
     },
     {
       "name": "mediaRuntime",
@@ -55,7 +53,6 @@
       "releaseRevision": 4,
       "architecture": "x64",
       "license": "LGPL-2.1 aggregate; see subComponents for bundled licenses",
-      "r2Key": "deps/media-runtime-windows-8.1.2-mpv-0.41.0-1731ad005e946075b58f299bdd40653a456288175bc5829b9bca38e786685af3",
       "sourceRelease": "media-runtime-windows-8.1.2-mpv-0.41.0-xfilesuite.4",
       "subComponents": [
         {
@@ -143,7 +140,7 @@
           "license": "BSD-3-Clause"
         }
       ],
-      "bundleSha256": "1731ad005e946075b58f299bdd40653a456288175bc5829b9bca38e786685af3"
+      "bundleSha256": "b1fa3a6b401659222507b76a6cbec1dbec155987a0995d9cdd3aca6f82466088"
     }
   ]
 }
