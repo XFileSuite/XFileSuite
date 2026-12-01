@@ -1,6 +1,6 @@
 {
   "sbomVersion": "1.0",
-  "generatedAt": "2026-12-01T14:54:46Z",
+  "generatedAt": "2026-12-01T15:41:58Z",
   "platform": "macos",
   "manifestId": "native-deps-macos-2026.07.30.1",
   "components": [
@@ -33,7 +33,7 @@
           "license": "MIT"
         }
       ],
-      "bundleSha256": "fd18975d902ee0ec8fa3f6590463a2dc6ba171167774bb181169fd567d5cddce"
+      "bundleSha256": "382f92be592e135d57cdda5616b3bcba303a9152fed17f771fec5fbda031d1c0"
     },
     {
       "name": "resvg",
@@ -45,7 +45,7 @@
       "subComponents": [
 
       ],
-      "binarySha256": "41f23b70c792cbefcafea44e2ea62d186afe2d59a864cd4122b8ee34e286e25f"
+      "binarySha256": "b7242b7ef4bc834117924c07fbc82ecbdfaf700587a9a80d96c259446071f71c"
     },
     {
       "name": "oxipng",
@@ -57,7 +57,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "ae933ff5723515dddb66d1f72e2c51b8ab06de618e4639752e66c15764a17164"
+      "bundleSha256": "ca73cf7e1111456ba7f7bdbc42e9f9a2804d56ff49fc50510507d8a643f151c3"
     },
     {
       "name": "mediaRuntime",
@@ -136,7 +136,7 @@
           "license": "BSD-3-Clause"
         }
       ],
-      "bundleSha256": "c0fba319c50b6f79ae469d586986f6deb6b3f4e975bf527620c87afc6336c471"
+      "bundleSha256": "087decfe94e2d4e7d5af510cf50c6cd2a6243b8e7c1cd689e208f5cbb34ab0b2"
     }
   ]
 }
