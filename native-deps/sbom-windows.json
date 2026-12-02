@@ -1,6 +1,6 @@
 {
   "sbomVersion": "1.0",
-  "generatedAt": "2026-12-01T15:36:10Z",
+  "generatedAt": "2026-12-02T01:26:29Z",
   "platform": "windows",
   "manifestId": "native-deps-windows-2026.07.20.1",
   "components": [
@@ -33,7 +33,7 @@
           "license": "MIT"
         }
       ],
-      "bundleSha256": "667be8e6c466201d37a00a24c6d942b401aaa3fc6d0641cf9bd3be76ddbabee0"
+      "bundleSha256": "bd635286b2a55aa70a41a2ac585b74165bfabb8bcb3a01c33b8a73d20a869645"
     },
     {
       "name": "oxipng",
@@ -45,7 +45,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "a81735014238265faf0e5bcc6d5519dddd5a965dcd1f33f784ae79c9fe0380a8"
+      "bundleSha256": "d51ce58048757c6764a7fa7d060f9b0487e88e2304a8cbe0d454f37b5d53c8b9"
     },
     {
       "name": "mediaRuntime",
@@ -140,7 +140,19 @@
           "license": "BSD-3-Clause"
         }
       ],
-      "bundleSha256": "b1fa3a6b401659222507b76a6cbec1dbec155987a0995d9cdd3aca6f82466088"
+      "bundleSha256": "f9cef7a6d2d329fd51aefd0130bb65368c5cbc4d1fddc743b1952eac30e6a703"
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.23.2",
+      "releaseRevision": 1,
+      "architecture": "x64",
+      "license": "MIT",
+      "sourceRelease": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.23.2",
+      "subComponents": [
+
+      ],
+      "bundleSha256": "9fcc0c11ed1c869ba1b734fd7aa69896fdb565ca872c8d54a0155abbbc4eba88"
     }
   ]
 }
