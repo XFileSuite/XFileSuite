@@ -7,35 +7,35 @@
       "version": "7.1.2-29",
       "releaseRevision": 4,
       "architecture": "universal",
-      "bundleSha256": "08bf60cdf6ad424eb785d92849734119652b7810168b29b89bbe4ad4ac1fe929",
+      "bundleSha256": "a69808427eca4bb561eba918cfe41d3a2277443102f5b690c1f7e05f035d9d16",
       "sourceRelease": "imagemagick-macos-7.1.2-29-xfilesuite.4"
     },
     "resvg": {
       "version": "0.47.0",
       "releaseRevision": 1,
       "architecture": "universal",
-      "binarySha256": "5b30b7d81ba6f9238bbbe05cc4d9266ed5aa066a2940f53578c160de9238bc43",
+      "binarySha256": "c69d76919775c7154d82242252a128744866b11094d790fe8a48061f3b6bee3f",
       "sourceRelease": "resvg-macos-0.47.0-xfilesuite.1"
     },
     "oxipng": {
       "version": "10.2.0",
       "releaseRevision": 1,
       "architecture": "universal",
-      "bundleSha256": "068241e76aab4fe3040b9fe1096cf5c77beeb811ed5e772dd0212f4f7b25b262",
+      "bundleSha256": "599d8ca322738df260c57a01e993ed5144ce2cc1769b2457cb1483dbbc3ddd03",
       "sourceRelease": "https://github.com/oxipng/oxipng/releases/tag/v10.2.0"
     },
     "mediaRuntime": {
       "version": "8.1.2-mpv-0.41.0",
       "releaseRevision": 5,
       "architecture": "universal",
-      "bundleSha256": "34dbc1dde3c40f8ec3a737c9e2a10a235754991b1ba83377a71fbd6822474574",
+      "bundleSha256": "de14242c093084da274035a8e7ff89ba0f5b6d94efb48949548213d27cb31797",
       "sourceRelease": "media-runtime-macos-8.1.2-mpv-0.41.0-xfilesuite.5"
     },
     "onnxruntime": {
       "version": "1.23.2",
       "releaseRevision": 1,
       "architecture": "universal",
-      "bundleSha256": "3e560b91f5b44749ef55d28c9fe08e3b4867f3bc3028a4c5d723f2fc0ed01ba0",
+      "bundleSha256": "15300c8e567f514c58e7148dae56488ee974ec3f4807227093e3d69417802f34",
       "sourceRelease": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.23.2"
     }
   }
