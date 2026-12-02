@@ -7,29 +7,36 @@
       "version": "7.1.2-29",
       "releaseRevision": 3,
       "architecture": "x64",
-      "bundleSha256": "bd635286b2a55aa70a41a2ac585b74165bfabb8bcb3a01c33b8a73d20a869645",
+      "bundleSha256": "052a8aa3449d6026db0b331d9cc648d64e1ab3b606169dda7d310ae922cf7470",
       "sourceRelease": "imagemagick-windows-7.1.2-29-xfilesuite.3"
     },
     "oxipng": {
       "version": "10.2.0",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "d51ce58048757c6764a7fa7d060f9b0487e88e2304a8cbe0d454f37b5d53c8b9",
+      "bundleSha256": "dfedd3a214a86668a050741f12e110c7e6a2e9170ac44ded09a41deca7df8568",
       "sourceRelease": "https://github.com/oxipng/oxipng/releases/tag/v10.2.0"
     },
     "mediaRuntime": {
       "version": "8.1.2-mpv-0.41.0",
       "releaseRevision": 4,
       "architecture": "x64",
-      "bundleSha256": "f9cef7a6d2d329fd51aefd0130bb65368c5cbc4d1fddc743b1952eac30e6a703",
+      "bundleSha256": "fd27dd93403b1ba7f9007efdbf355072a7f0ecdca8b4788603d3f653c7c01edb",
       "sourceRelease": "media-runtime-windows-8.1.2-mpv-0.41.0-xfilesuite.4"
     },
     "onnxruntime": {
       "version": "1.23.2",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "9fcc0c11ed1c869ba1b734fd7aa69896fdb565ca872c8d54a0155abbbc4eba88",
+      "bundleSha256": "4d97b49c77021796dcc3b64f7179468021cfa05d68701d4fe9effaf6af5359b3",
       "sourceRelease": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.23.2"
+    },
+    "resvg": {
+      "version": "0.47.0",
+      "releaseRevision": 1,
+      "architecture": "x64",
+      "bundleSha256": "f3e5ea28f540d5028099324d9e73668542a78e2d91fe94a4b89346f819656684",
+      "sourceRelease": "https://github.com/linebender/resvg/releases/tag/v0.47.0"
     }
   }
 }
