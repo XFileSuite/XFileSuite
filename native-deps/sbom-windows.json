@@ -1,6 +1,6 @@
 {
   "sbomVersion": "1.0",
-  "generatedAt": "2026-12-02T06:05:45Z",
+  "generatedAt": "2026-12-09T15:06:58Z",
   "platform": "windows",
   "manifestId": "native-deps-windows-2026.07.20.1",
   "components": [
@@ -33,7 +33,7 @@
           "license": "MIT"
         }
       ],
-      "bundleSha256": "052a8aa3449d6026db0b331d9cc648d64e1ab3b606169dda7d310ae922cf7470"
+      "bundleSha256": "e1ac54e4a52a9320e7167d4551c9dba10a57f51cc8b9e7f9e610a947071facb7"
     },
     {
       "name": "oxipng",
@@ -45,7 +45,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "dfedd3a214a86668a050741f12e110c7e6a2e9170ac44ded09a41deca7df8568"
+      "bundleSha256": "8a87b70bdf07f61009047f7bc43998e5fda09a0c26ef02b9af98be758d4773a1"
     },
     {
       "name": "mediaRuntime",
@@ -140,7 +140,7 @@
           "license": "BSD-3-Clause"
         }
       ],
-      "bundleSha256": "fd27dd93403b1ba7f9007efdbf355072a7f0ecdca8b4788603d3f653c7c01edb"
+      "bundleSha256": "4d4a9c67b79a070eeb84ddbb50b50467650ed50bf95d5a1613811ca4e5c50cee"
     },
     {
       "name": "onnxruntime",
@@ -152,7 +152,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "4d97b49c77021796dcc3b64f7179468021cfa05d68701d4fe9effaf6af5359b3"
+      "bundleSha256": "78eab144da658d9d2c50a96351e7b613a8352e7dfba181b79d9ed01adf6b6363"
     },
     {
       "name": "resvg",
@@ -164,7 +164,19 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "f3e5ea28f540d5028099324d9e73668542a78e2d91fe94a4b89346f819656684"
+      "bundleSha256": "7b9005b0a2510489f9a4332684e0802b1755aee7e5ed2a0cd13b731c178d1186"
+    },
+    {
+      "name": "ktx",
+      "version": "4.4.2",
+      "releaseRevision": 1,
+      "architecture": "x64",
+      "license": "Apache-2.0",
+      "sourceRelease": "https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2",
+      "subComponents": [
+
+      ],
+      "bundleSha256": "aab33ab1199cfccf9fa396d628427d820ff8fdc734a83c95f4307364812a2e85"
     }
   ]
 }
