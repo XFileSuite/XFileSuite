@@ -1,6 +1,6 @@
 {
   "sbomVersion": "1.0",
-  "generatedAt": "2026-12-09T15:06:58Z",
+  "generatedAt": "2026-12-09T16:28:33Z",
   "platform": "windows",
   "manifestId": "native-deps-windows-2026.07.20.1",
   "components": [
@@ -33,7 +33,7 @@
           "license": "MIT"
         }
       ],
-      "bundleSha256": "e1ac54e4a52a9320e7167d4551c9dba10a57f51cc8b9e7f9e610a947071facb7"
+      "bundleSha256": "955d8bc910c9a90656ccd60fc331749ac9403aeef780957c16dea7c3f9379533"
     },
     {
       "name": "oxipng",
@@ -45,7 +45,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "8a87b70bdf07f61009047f7bc43998e5fda09a0c26ef02b9af98be758d4773a1"
+      "bundleSha256": "5da0f68842b8bdf9ccd6eda40b1760b05d463d093a803ffcb5777dc669c4902f"
     },
     {
       "name": "mediaRuntime",
@@ -140,7 +140,7 @@
           "license": "BSD-3-Clause"
         }
       ],
-      "bundleSha256": "4d4a9c67b79a070eeb84ddbb50b50467650ed50bf95d5a1613811ca4e5c50cee"
+      "bundleSha256": "fcd626ba69d1894494010a9d0f6172b349aa7df3e14ee18631974c04ef1c0a54"
     },
     {
       "name": "onnxruntime",
@@ -152,7 +152,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "78eab144da658d9d2c50a96351e7b613a8352e7dfba181b79d9ed01adf6b6363"
+      "bundleSha256": "e360fa6302e5b67cf7c6fd7328c271a0f0477831dfa3583e504f2e5c39c1c823"
     },
     {
       "name": "resvg",
@@ -164,7 +164,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "7b9005b0a2510489f9a4332684e0802b1755aee7e5ed2a0cd13b731c178d1186"
+      "bundleSha256": "ea416606dd1b08ba30cbfbe111d37aeeb524d1eaf737a30c14c1365ca7ec2618"
     },
     {
       "name": "ktx",
@@ -176,7 +176,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "aab33ab1199cfccf9fa396d628427d820ff8fdc734a83c95f4307364812a2e85"
+      "bundleSha256": "6cf3a490a869968017aadea8bfb4c33919b79d6071a3d86ae4a1b7824a031339"
     }
   ]
 }
