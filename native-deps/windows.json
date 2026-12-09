@@ -7,42 +7,42 @@
       "version": "7.1.2-29",
       "releaseRevision": 3,
       "architecture": "x64",
-      "bundleSha256": "efbb6d8dcb18747a2b467f73ddf6a226d269f45b6bc6f010751397c9aa3edbcd",
+      "bundleSha256": "6b09a374a680f8743ed234d93e7a4b40909bfc115a49355739f2f796e9a76963",
       "sourceRelease": "imagemagick-windows-7.1.2-29-xfilesuite.3"
     },
     "oxipng": {
       "version": "10.2.0",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "310d94ed7d03a1c55d6e6690230338fddf52babe7e8c42376ab4e71fa9642228",
+      "bundleSha256": "4a10ef3f77c53aaf28545182ef213786a6fb5a7aee8fe0965d30843e8a60d756",
       "sourceRelease": "https://github.com/oxipng/oxipng/releases/tag/v10.2.0"
     },
     "mediaRuntime": {
       "version": "8.1.2-mpv-0.41.0",
       "releaseRevision": 4,
       "architecture": "x64",
-      "bundleSha256": "561eb4fadda108d7bc4c004e7a0a5a47c909e9c6aa7303bf5067482da71ac009",
+      "bundleSha256": "9ed90f3ec6b056602ac94950aa3e00dbf627af36a1118af1e85382ee0bf71050",
       "sourceRelease": "media-runtime-windows-8.1.2-mpv-0.41.0-xfilesuite.4"
     },
     "onnxruntime": {
       "version": "1.23.2",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "be9dadd85189eb36ec88673e831c625c4fa4c20d0b558792c1e5e0a49ebff158",
+      "bundleSha256": "dbf67b7ee5a8d08bbe0c0d59983fe468f14e9b9c6af648f834fc1bb4d9429522",
       "sourceRelease": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.23.2"
     },
     "resvg": {
       "version": "0.47.0",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "9b5b0e92ee47883bc791c09a5d89c6139305606045968fe2379ade0884812bf2",
+      "bundleSha256": "ae8b6bd5e0313bda6c29f500a1a08c4a9ffd93042a7712c8ce42f23633730e8d",
       "sourceRelease": "https://github.com/linebender/resvg/releases/tag/v0.47.0"
     },
     "ktx": {
       "version": "4.4.2",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "acbde03051d9722dc52e56c6c0c407226fb3df208077c7a7fdc74029cc25a5c4",
+      "bundleSha256": "8f3770124b490bbe0ca8948bd6acd04177208d91f35de33894d9662e23b28e7e",
       "sourceRelease": "https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2"
     }
   }
