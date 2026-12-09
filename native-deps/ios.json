@@ -4,11 +4,11 @@
   "minimumIOS": "15.0",
   "components": {
     "iosRuntime": {
-      "bundleSha256": "38de802b58271957c9d237d0d19f714059a6ccf5ae54c8f884270a2f660b1ed4",
-      "sourceRelease": "ios-native-deps-c4ea90fcf15786c19bc5959d",
-      "sourceSha256": "0293899b08a55855fce2475258885f1c6824e0709971401f91cb1b5274e0fd5c",
+      "bundleSha256": "8bffe313ba015c61c5796006b70fb7412de400f16b3edc3d18208def031d1450",
+      "sourceRelease": "ios-native-deps-6174a1f9591486a7ea9db6a3",
+      "sourceSha256": "99215044bfa13797a97f4fc852ccfda835a693af9213cc31aa94d861788cad77",
       "sourceArchive": "xfilesuite-ios-source.tar.gz",
-      "recipe": "d14f7a400ebe404f521debe306b93478793c4fa489fac02846adeff2a26d3adf"
+      "recipe": "806bce41e7a7803a436abd2aabb1c89e4904fedd176a3feea0bf835ae9a47765"
     }
   }
 }
