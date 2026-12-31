@@ -7,43 +7,50 @@
       "version": "7.1.2-29",
       "releaseRevision": 4,
       "architecture": "universal",
-      "bundleSha256": "652c5a6458cc6729c9e86bf16176938490d4cd3658ea562c7855b3120758f043",
+      "bundleSha256": "5e1fcb48c0836219b871432947b8c19e3846fa80f35780da612c49f27532e59e",
       "sourceRelease": "imagemagick-macos-7.1.2-29-xfilesuite.4"
     },
     "resvg": {
       "version": "0.47.0",
       "releaseRevision": 1,
       "architecture": "universal",
-      "binarySha256": "b619e08fc180aa432a54b0d26511cac2a54c71118cd703628e231d15842bf3d3",
+      "binarySha256": "f8cfdc91d46ec11ef47f0f35ed1247c3140d96d2d19a207bb3e0c8201eba5329",
       "sourceRelease": "resvg-macos-0.47.0-xfilesuite.1"
     },
     "oxipng": {
       "version": "10.2.0",
       "releaseRevision": 1,
       "architecture": "universal",
-      "bundleSha256": "f5cdb9962ac00dbdf89f6d8f0cd3e688cd58f20c5321d11bc952b1de2e22165a",
+      "bundleSha256": "f5a7e4fd2a6b79841cb948fcf820f1edf51d86ea5e88697558744e7fe61738b0",
       "sourceRelease": "https://github.com/oxipng/oxipng/releases/tag/v10.2.0"
     },
     "mediaRuntime": {
       "version": "8.1.2-mpv-0.41.0",
       "releaseRevision": 5,
       "architecture": "universal",
-      "bundleSha256": "1f6e979e6f087f38acceb5fb26bce6c58cddce543da69d647eb52823ba011519",
+      "bundleSha256": "42687b23b62a853fa593a8cffa3e0a405f5134c33a8d10bffa7b35496fd921c0",
       "sourceRelease": "media-runtime-macos-8.1.2-mpv-0.41.0-xfilesuite.5"
     },
     "onnxruntime": {
       "version": "1.23.2",
       "releaseRevision": 1,
       "architecture": "universal",
-      "bundleSha256": "ed54c5d066d320477d5faab14c6df62a06ea7ed4fffd77970cf55483d85b91fd",
+      "bundleSha256": "fd0175e9bef549109cc19d5520fb34fa69cd7a741d882a55a0b4d9abba990ee3",
       "sourceRelease": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.23.2"
     },
     "ktx": {
       "version": "4.4.2",
       "releaseRevision": 1,
       "architecture": "universal",
-      "bundleSha256": "6b3551ae9d1563d052f075023b0fedc59371194129962adca12cefd38668e254",
+      "bundleSha256": "9b1b2107e2fe08dae9d198bed1b5b70dd8cb9cf9d65bca5b7551744294c5f948",
       "sourceRelease": "https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2"
+    },
+    "vtracer": {
+      "version": "0.6.5",
+      "releaseRevision": 1,
+      "architecture": "universal",
+      "bundleSha256": "753630d1a0f54e709c1582b49fbd1dcf40437126de2bcce13dea1e21fe441d91",
+      "sourceRelease": "https://crates.io/crates/vtracer/0.6.5"
     }
   }
 }
