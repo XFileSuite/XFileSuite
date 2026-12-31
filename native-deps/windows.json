@@ -7,42 +7,49 @@
       "version": "7.1.2-29",
       "releaseRevision": 3,
       "architecture": "x64",
-      "bundleSha256": "6b09a374a680f8743ed234d93e7a4b40909bfc115a49355739f2f796e9a76963",
+      "bundleSha256": "1344c83f9f4c4f212d7e0c7eef063a00b75a0f3bc365e4a9187759b9728e9819",
       "sourceRelease": "imagemagick-windows-7.1.2-29-xfilesuite.3"
     },
     "oxipng": {
       "version": "10.2.0",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "4a10ef3f77c53aaf28545182ef213786a6fb5a7aee8fe0965d30843e8a60d756",
+      "bundleSha256": "e58985a5d2a7b9c8130b6a5e3c9e7f3c982e5ec03130b2acfe48336eed614f32",
       "sourceRelease": "https://github.com/oxipng/oxipng/releases/tag/v10.2.0"
     },
     "mediaRuntime": {
       "version": "8.1.2-mpv-0.41.0",
       "releaseRevision": 4,
       "architecture": "x64",
-      "bundleSha256": "9ed90f3ec6b056602ac94950aa3e00dbf627af36a1118af1e85382ee0bf71050",
+      "bundleSha256": "a14ee41b73317a56d6fbe9fb9b61a87d34c078cfdd5ab2d7a8605c68f87faf5d",
       "sourceRelease": "media-runtime-windows-8.1.2-mpv-0.41.0-xfilesuite.4"
     },
     "onnxruntime": {
       "version": "1.23.2",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "dbf67b7ee5a8d08bbe0c0d59983fe468f14e9b9c6af648f834fc1bb4d9429522",
+      "bundleSha256": "1b3fa22486a82c47ad5f405ad7409dc690bf7cba37a4dc82663f13be2d780309",
       "sourceRelease": "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.23.2"
+    },
+    "vtracer": {
+      "version": "0.6.5",
+      "releaseRevision": 1,
+      "architecture": "x64",
+      "bundleSha256": "807d4bbb2cc7853084f47711037cf55b58592f951893144ec1b2c102e19cbebb",
+      "sourceRelease": "https://crates.io/crates/vtracer/0.6.5"
     },
     "resvg": {
       "version": "0.47.0",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "ae8b6bd5e0313bda6c29f500a1a08c4a9ffd93042a7712c8ce42f23633730e8d",
+      "bundleSha256": "ba1650288be5f3c28499a0e291572f07fa3cfd3b73726672efdab7bad9b55083",
       "sourceRelease": "https://github.com/linebender/resvg/releases/tag/v0.47.0"
     },
     "ktx": {
       "version": "4.4.2",
       "releaseRevision": 1,
       "architecture": "x64",
-      "bundleSha256": "8f3770124b490bbe0ca8948bd6acd04177208d91f35de33894d9662e23b28e7e",
+      "bundleSha256": "0ddab03aa295a73717721ed96b304ec6b29e10d08d8eb57c92f8d41fd31a50da",
       "sourceRelease": "https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2"
     }
   }

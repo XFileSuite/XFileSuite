@@ -1,6 +1,6 @@
 {
   "sbomVersion": "1.0",
-  "generatedAt": "2026-12-10T01:10:18Z",
+  "generatedAt": "2026-12-31T02:10:47Z",
   "platform": "windows",
   "manifestId": "native-deps-windows-2026.07.20.1",
   "components": [
@@ -33,7 +33,7 @@
           "license": "MIT"
         }
       ],
-      "bundleSha256": "6b09a374a680f8743ed234d93e7a4b40909bfc115a49355739f2f796e9a76963"
+      "bundleSha256": "1344c83f9f4c4f212d7e0c7eef063a00b75a0f3bc365e4a9187759b9728e9819"
     },
     {
       "name": "oxipng",
@@ -45,7 +45,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "4a10ef3f77c53aaf28545182ef213786a6fb5a7aee8fe0965d30843e8a60d756"
+      "bundleSha256": "e58985a5d2a7b9c8130b6a5e3c9e7f3c982e5ec03130b2acfe48336eed614f32"
     },
     {
       "name": "mediaRuntime",
@@ -140,7 +140,7 @@
           "license": "BSD-3-Clause"
         }
       ],
-      "bundleSha256": "9ed90f3ec6b056602ac94950aa3e00dbf627af36a1118af1e85382ee0bf71050"
+      "bundleSha256": "a14ee41b73317a56d6fbe9fb9b61a87d34c078cfdd5ab2d7a8605c68f87faf5d"
     },
     {
       "name": "onnxruntime",
@@ -152,7 +152,282 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "dbf67b7ee5a8d08bbe0c0d59983fe468f14e9b9c6af648f834fc1bb4d9429522"
+      "bundleSha256": "1b3fa22486a82c47ad5f405ad7409dc690bf7cba37a4dc82663f13be2d780309"
+    },
+    {
+      "name": "vtracer",
+      "version": "0.6.5",
+      "releaseRevision": 1,
+      "architecture": "x64",
+      "license": "MIT OR Apache-2.0",
+      "sourceRelease": "https://crates.io/crates/vtracer/0.6.5",
+      "subComponents": [
+        {
+          "name": "adler",
+          "version": "1.0.2",
+          "license": "0BSD OR MIT OR Apache-2.0",
+          "sha256": "f26201604c87b1e01bd3d98f8d5d9a8fcbb815e8cedb41ffccbeb4bf593a35fe"
+        },
+        {
+          "name": "adler32",
+          "version": "1.2.0",
+          "license": "Zlib",
+          "sha256": "aae1277d39aeec15cb388266ecc24b11c80469deae6067e17a1a7aa9e5c1f234"
+        },
+        {
+          "name": "atty",
+          "version": "0.2.14",
+          "license": "MIT",
+          "sha256": "d9b39be18770d11421cdb1b9947a45dd3f37e93092cbf377614828a319d5fee8"
+        },
+        {
+          "name": "autocfg",
+          "version": "1.5.0",
+          "license": "Apache-2.0 OR MIT",
+          "sha256": "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
+        },
+        {
+          "name": "bit-vec",
+          "version": "0.6.3",
+          "license": "MIT/Apache-2.0",
+          "sha256": "349f9b6a179ed607305526ca489b34ad0a41aed5f7980fa90eb03160b69598fb"
+        },
+        {
+          "name": "bitflags",
+          "version": "1.3.2",
+          "license": "MIT/Apache-2.0",
+          "sha256": "bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a"
+        },
+        {
+          "name": "bytemuck",
+          "version": "1.24.0",
+          "license": "Zlib OR Apache-2.0 OR MIT",
+          "sha256": "1fbdf580320f38b612e485521afda1ee26d10cc9884efaaa750d383e13e3c5f4"
+        },
+        {
+          "name": "byteorder",
+          "version": "1.5.0",
+          "license": "Unlicense OR MIT",
+          "sha256": "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b"
+        },
+        {
+          "name": "cfg-if",
+          "version": "1.0.4",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
+        },
+        {
+          "name": "clap",
+          "version": "2.34.0",
+          "license": "MIT",
+          "sha256": "a0610544180c38b88101fecf2dd634b174a62eef6946f84dfc6a7127512b381c"
+        },
+        {
+          "name": "color_quant",
+          "version": "1.1.0",
+          "license": "MIT",
+          "sha256": "3d7b894f5411737b7867f4827955924d7c254fc9f4d91a6aad6b097804b1018b"
+        },
+        {
+          "name": "crc32fast",
+          "version": "1.5.0",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "9481c1c90cbf2ac953f07c8d4a58aa3945c425b7185c9154d67a65e4230da511"
+        },
+        {
+          "name": "crossbeam-deque",
+          "version": "0.8.6",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "9dd111b7b7f7d55b72c0a6ae361660ee5853c9af73f70c3c2ef6858b950e2e51"
+        },
+        {
+          "name": "crossbeam-epoch",
+          "version": "0.9.18",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "5b82ac4a3c2ca9c3460964f020e1402edd5753411d7737aa39c3714ad1b5420e"
+        },
+        {
+          "name": "crossbeam-utils",
+          "version": "0.8.21",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "d0a5c400df2834b80a4c3327b3aad3a4c4cd4de0629063962b03235697506a28"
+        },
+        {
+          "name": "deflate",
+          "version": "0.8.6",
+          "license": "MIT/Apache-2.0",
+          "sha256": "73770f8e1fe7d64df17ca66ad28994a0a623ea497fa69486e14984e715c5d174"
+        },
+        {
+          "name": "either",
+          "version": "1.15.0",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "48c757948c5ede0e46177b7add2e67155f70e33c07fea8284df6576da70b3719"
+        },
+        {
+          "name": "fastrand",
+          "version": "2.3.0",
+          "license": "Apache-2.0 OR MIT",
+          "sha256": "37909eebbb50d72f9059c3b6d82c0463f2ff062c9e95845c43a6c9c0355411be"
+        },
+        {
+          "name": "flo_curves",
+          "version": "0.3.1",
+          "license": "Apache-2.0",
+          "sha256": "1c227ffb4f98baa9073c033e23243089d0ed3dd1f5cd620894452074db48a29b"
+        },
+        {
+          "name": "gif",
+          "version": "0.11.4",
+          "license": "MIT/Apache-2.0",
+          "sha256": "3edd93c6756b4dfaf2709eafcc345ba2636565295c198a9cfbf75fa5e3e00b06"
+        },
+        {
+          "name": "image",
+          "version": "0.23.14",
+          "license": "MIT",
+          "sha256": "24ffcb7e7244a9bf19d35bf2883b9c080c4ced3c07a9895572178cdb8f13f6a1"
+        },
+        {
+          "name": "itertools",
+          "version": "0.8.2",
+          "license": "MIT/Apache-2.0",
+          "sha256": "f56a2d0bc861f9165be4eb3442afd3c236d8a98afd426f65d92324ae1091a484"
+        },
+        {
+          "name": "jpeg-decoder",
+          "version": "0.1.22",
+          "license": "MIT / Apache-2.0",
+          "sha256": "229d53d58899083193af11e15917b5640cd40b29ff475a1fe4ef725deb02d0f2"
+        },
+        {
+          "name": "log",
+          "version": "0.4.28",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "34080505efa8e45a4b816c349525ebe327ceaa8559756f0356cba97ef3bf7432"
+        },
+        {
+          "name": "miniz_oxide",
+          "version": "0.3.7",
+          "license": "MIT",
+          "sha256": "791daaae1ed6889560f8c4359194f56648355540573244a5448a83ba1ecc7435"
+        },
+        {
+          "name": "miniz_oxide",
+          "version": "0.4.4",
+          "license": "MIT OR Zlib OR Apache-2.0",
+          "sha256": "a92518e98c078586bc6c934028adcca4c92a53d6a958196de835170a01d84e4b"
+        },
+        {
+          "name": "num-integer",
+          "version": "0.1.46",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "7969661fd2958a5cb096e56c8e1ad0444ac2bbcd0061bd28660485a44879858f"
+        },
+        {
+          "name": "num-iter",
+          "version": "0.1.45",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "1429034a0490724d0075ebb2bc9e875d6503c3cf69e235a8941aa757d83ef5bf"
+        },
+        {
+          "name": "num-rational",
+          "version": "0.3.2",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "12ac428b1cb17fce6f731001d307d351ec70a6d202fc2e60f7d4c5e42d8f4f07"
+        },
+        {
+          "name": "num-traits",
+          "version": "0.2.19",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
+        },
+        {
+          "name": "png",
+          "version": "0.16.8",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "3c3287920cb847dee3de33d301c463fba14dda99db24214ddf93f83d3021f4c6"
+        },
+        {
+          "name": "rayon",
+          "version": "1.11.0",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "368f01d005bf8fd9b1206fb6fa653e6c4a81ceb1466406b81792d87c5677a58f"
+        },
+        {
+          "name": "rayon-core",
+          "version": "1.13.0",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91"
+        },
+        {
+          "name": "roots",
+          "version": "0.0.6",
+          "license": "BSD-2-Clause",
+          "sha256": "84348444bd7ad45729d0c49a4240d7cdc11c9d512c06c5ad1835c1ad4acda6db"
+        },
+        {
+          "name": "scoped_threadpool",
+          "version": "0.1.9",
+          "license": "MIT",
+          "sha256": "1d51f5df5af43ab3f1360b429fa5e0152ac5ce8c0bd6485cae490332e96846a8"
+        },
+        {
+          "name": "smallvec",
+          "version": "1.15.1",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "67b1b7a3b5fe4f1376887184045fcf45c69e92af734b7aaddc05fb777b6fbd03"
+        },
+        {
+          "name": "strsim",
+          "version": "0.8.0",
+          "license": "MIT",
+          "sha256": "8ea5119cdb4c55b55d432abb513a0429384878c15dde60cc77b1c99de1a95a6a"
+        },
+        {
+          "name": "textwrap",
+          "version": "0.11.0",
+          "license": "MIT",
+          "sha256": "d326610f408c7a4eb6f51c37c330e496b08506c9457c9d34287ecc38809fb060"
+        },
+        {
+          "name": "tiff",
+          "version": "0.6.1",
+          "license": "MIT",
+          "sha256": "9a53f4706d65497df0c4349241deddf35f84cee19c87ed86ea8ca590f4464437"
+        },
+        {
+          "name": "unicode-width",
+          "version": "0.1.14",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "7dd6e30e90baa6f72411720665d41d89b9a3d039dc45b8faea1ddd07f617f6af"
+        },
+        {
+          "name": "vec_map",
+          "version": "0.8.2",
+          "license": "MIT/Apache-2.0",
+          "sha256": "f1bddf1187be692e79c5ffeab891132dfb0f236ed36a43c7ed39f1165ee20191"
+        },
+        {
+          "name": "visioncortex",
+          "version": "0.8.9",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "c03ba59afbaefbf8907f0b5a540b2c622b2ffa500c6064b00e33dddf15d683ed"
+        },
+        {
+          "name": "weezl",
+          "version": "0.1.10",
+          "license": "MIT OR Apache-2.0",
+          "sha256": "a751b3277700db47d3e574514de2eced5e54dc8a5436a3bf7a0b248b2cee16f3"
+        },
+        {
+          "name": "winapi",
+          "version": "0.3.9",
+          "license": "MIT/Apache-2.0",
+          "sha256": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419"
+        }
+      ],
+      "bundleSha256": "807d4bbb2cc7853084f47711037cf55b58592f951893144ec1b2c102e19cbebb"
     },
     {
       "name": "resvg",
@@ -164,7 +439,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "ae8b6bd5e0313bda6c29f500a1a08c4a9ffd93042a7712c8ce42f23633730e8d"
+      "bundleSha256": "ba1650288be5f3c28499a0e291572f07fa3cfd3b73726672efdab7bad9b55083"
     },
     {
       "name": "ktx",
@@ -176,7 +451,7 @@
       "subComponents": [
 
       ],
-      "bundleSha256": "8f3770124b490bbe0ca8948bd6acd04177208d91f35de33894d9662e23b28e7e"
+      "bundleSha256": "0ddab03aa295a73717721ed96b304ec6b29e10d08d8eb57c92f8d41fd31a50da"
     }
   ]
 }
